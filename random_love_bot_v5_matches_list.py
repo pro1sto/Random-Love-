@@ -448,9 +448,7 @@ async def start(message: Message, state: FSMContext):
         return
     await message.answer(
         "Добро пожаловать в <b>Random Love</b> ❤️\n\n"
-        "Сервис знакомств только для совершеннолетних (18+).\n"
         "Продолжая, ты подтверждаешь, что тебе исполнилось 18 лет, "
-        "и соглашаешься с тем, что анкета будет видна другим пользователям.\n\n"
         "Укажи возраст (18–99):"
     )
     await state.set_state(Registration.age)
@@ -692,9 +690,6 @@ async def open_chat(call: CallbackQuery):
     await call.answer()
     await call.message.answer(
         "💬 Ты начал(а) общение с этим совпадением. Отправляй сообщения, "
-        "фото, видео, голосовые или стикеры — я передам их собеседнику. "
-        "Чтобы переключиться на другой диалог, открой «💞 Мои совпадения». "
-        "Telegram-профили и username не раскрываются."
     )
 
 
