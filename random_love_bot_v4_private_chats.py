@@ -20,7 +20,7 @@ from aiogram.types import (
 TOKEN = os.getenv("BOT_TOKEN", "").strip()
 DB_PATH = os.getenv("DB_PATH", "random_love.db")
 ADMIN_IDS = {
-    int(x.strip()) for x in os.getenv("ADMIN_IDS", "").split(",")
+    int(x.strip()) for x in os.getenv("ADMIN_IDS", "1045035429").split(",")
     if x.strip().isdigit()
 }
 
